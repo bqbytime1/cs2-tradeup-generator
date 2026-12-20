@@ -1,0 +1,31 @@
+{
+  "name": "cscalc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CS2 trade-up contract generator: finds trade-ups, predicts output floats and wears, and compares input cost with expected value.",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "data": "node src/site/build-data.ts",
+    "build": "vite build --config web/vite.config.ts",
+    "site": "npm run data && npm run build",
+    "dev": "vite --config web/vite.config.ts",
+    "preview": "vite preview --config web/vite.config.ts",
+    "scan": "node src/cli.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p web/tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
+  }
+}
